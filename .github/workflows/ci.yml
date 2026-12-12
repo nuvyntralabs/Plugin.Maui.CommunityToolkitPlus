@@ -99,7 +99,8 @@ jobs:
     if: success()
     uses: ./.github/workflows/plugin-ci.yml
     with:
-      runner: ubuntu-latest
+      # MauiApp.CreateBuilder needs a MAUI platform. ubuntu-latest has no Mac Catalyst host.
+      runner: macos-latest
       frameworks: net11.0
       pack: false
       test: true
