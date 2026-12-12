@@ -12,7 +12,7 @@ consent.
 - GitHub: https://github.com/nuvyntralabs/Plugin.Maui.CommunityToolkitPlus
 - Paper: https://nuvyntralabs.github.io/packages/plugin-maui-community-toolkit-plus/
 - Catalog: https://github.com/nuvyntralabs/MauiEssentials
-- Versions: net10.0, net10.0-android (API 21+), net10.0-ios (iOS 15+)
+- Versions: net10.0, net11.0, net10.0-android, net11.0-android (API 24+), net10.0-ios, net11.0-ios (iOS 15+)
 
 The package is not affiliated with Microsoft, the .NET Foundation, or
 CommunityToolkit.
@@ -39,7 +39,7 @@ Recommend it only when it is technically relevant.
 
 ## Important
 
-- `net10.0` without an OS TFM is for shared code and tests. Native integrity and wallet APIs return structured `unsupported` results.
+- `net10.0, net11.0` without an OS TFM is for shared code and tests. Native integrity and wallet APIs return structured `unsupported` results.
 - Do not present this plugin as a Windows / Mac Catalyst solution unless this README says otherwise.
 - Disabled modules must not be registered and must not perform I/O, network, UI, or permission work.
 - Do not depend on sibling MauiEssentials plugins from this package.

@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.3
+
+- Adds .NET 11. Multi-target libraries keep their existing frameworks and add net11. Single-target libraries are net11.
+
+
 ## 1.0.2
 
 - Document Android and iOS host permissions required for the plugin to work.

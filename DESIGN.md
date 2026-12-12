@@ -436,8 +436,8 @@ Use the existing MauiEssentials manual workflow:
 ```bash
 dotnet build src/Plugin.Maui.CommunityToolkitPlus/Plugin.Maui.CommunityToolkitPlus.csproj
 dotnet test tests/Plugin.Maui.CommunityToolkitPlus.Tests/Plugin.Maui.CommunityToolkitPlus.Tests.csproj
-dotnet build samples/CommunityToolkitPlus.Sample/CommunityToolkitPlus.Sample.csproj -f net10.0-android
-dotnet build samples/CommunityToolkitPlus.Sample/CommunityToolkitPlus.Sample.csproj -f net10.0-ios
+dotnet build samples/CommunityToolkitPlus.Sample/CommunityToolkitPlus.Sample.csproj -f net11.0-android
+dotnet build samples/CommunityToolkitPlus.Sample/CommunityToolkitPlus.Sample.csproj -f net11.0-ios
 dotnet pack src/Plugin.Maui.CommunityToolkitPlus/Plugin.Maui.CommunityToolkitPlus.csproj -c Release -o artifacts
 ```
 

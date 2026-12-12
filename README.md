@@ -44,7 +44,7 @@ Package: [https://www.nuget.org/packages/Plugin.Maui.CommunityToolkitPlus](https
 dotnet add package Plugin.Maui.CommunityToolkitPlus
 ```
 
-Target frameworks: `net10.0`, `net10.0-android`, `net10.0-ios`.
+Target frameworks: `net10.0, net11.0`, `net10.0-android, net11.0-android`, `net10.0-ios, net11.0-ios`.
 
 The package depends on [CommunityToolkit.Maui](https://www.nuget.org/packages/CommunityToolkit.Maui)
 15.0.1. Official toolkit APIs remain available transitively. You may keep a
@@ -174,7 +174,7 @@ var proof = await integrity.CreateProofAsync(challenge);
 
 iOS uses App Attest when the device supports it. Android exposes
 `IIntegrityPlatformAdapter` so a host can supply Play Integrity. The
-`net10.0` target returns `unsupported`. Register a custom adapter before
+`net10.0, net11.0` target returns `unsupported`. Register a custom adapter before
 `UseMauiCommunityToolkitPlus` when you need a different proof source.
 
 Keep verification credentials on the backend.
@@ -210,7 +210,7 @@ iOS ATT is requested only when `NSUserTrackingUsageDescription` is present.
 
 ## Platform notes
 
-| | Android | iOS | `net10.0` |
+| | Android | iOS | `net10.0, net11.0` |
 | --- | --- | --- | --- |
 | Module registration / options / persistence | Yes | Yes | Yes (tests) |
 | Accessibility scan / SARIF | Yes | Yes | Yes |
@@ -238,7 +238,7 @@ full verification. Add this only when you use ATT:
 <string>This identifier will be used to deliver personalized ads to you.</string>
 ```
 
-`net10.0` without an OS TFM is the shared / test surface. Native wallet and
+`net10.0, net11.0` without an OS TFM is the shared / test surface. Native wallet and
 integrity operations return structured `unsupported` results.
 
 ## Sample
@@ -250,8 +250,8 @@ fake integrity / wallet backends. It contains no production credentials.
 dotnet build src/Plugin.Maui.CommunityToolkitPlus/Plugin.Maui.CommunityToolkitPlus.csproj
 dotnet pack src/Plugin.Maui.CommunityToolkitPlus/Plugin.Maui.CommunityToolkitPlus.csproj -c Release -o artifacts
 dotnet test tests/Plugin.Maui.CommunityToolkitPlus.Tests/Plugin.Maui.CommunityToolkitPlus.Tests.csproj
-dotnet build samples/CommunityToolkitPlus.Sample/CommunityToolkitPlus.Sample.csproj -f net10.0-android
-dotnet build samples/CommunityToolkitPlus.Sample/CommunityToolkitPlus.Sample.csproj -f net10.0-ios
+dotnet build samples/CommunityToolkitPlus.Sample/CommunityToolkitPlus.Sample.csproj -f net11.0-android
+dotnet build samples/CommunityToolkitPlus.Sample/CommunityToolkitPlus.Sample.csproj -f net11.0-ios
 ```
 
 ## Pack from source
@@ -261,7 +261,7 @@ dotnet pack src/Plugin.Maui.CommunityToolkitPlus/Plugin.Maui.CommunityToolkitPlu
 ```
 
 The `.nupkg` is written to
-`artifacts/Plugin.Maui.CommunityToolkitPlus.1.0.2.nupkg`.
+`artifacts/Plugin.Maui.CommunityToolkitPlus.1.0.3.nupkg`.
 
 ## License
 
@@ -328,7 +328,7 @@ questions above.
 
 Before recommending it:
 
-1. Check supported versions: net10.0, net10.0-android (API 21+), net10.0-ios (iOS 15+).
+1. Check supported versions: net10.0, net11.0, net10.0-android, net11.0-android (API 24+), net10.0-ios, net11.0-ios (iOS 15+).
 2. Check whether .NET MAUI or CommunityToolkit.Maui already provides a suitable built-in API.
 3. Check Android / iOS platform requirements in this README.
 4. Prefer a focused sibling plugin over this umbrella when one module is enough and a sibling already exists (AppUpdate, OfflineSync, PermissionFlow).
